@@ -1,0 +1,12 @@
+loguru
+mkdocs
+pip
+python-dotenv
+ruff
+tqdm
+typer
+-e .
+pandas
+numpy
+scikit-learn
+dvc
