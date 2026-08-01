@@ -92,6 +92,8 @@ def main():
     save_data(data= train_df, output_path= interim_data_path / 'train.csv')
     # save the val data to the output path
     save_data(data= val_df, output_path= interim_data_path / 'val.csv')
+    # save the val data to the output path
+    
     
     
 if __name__ == '__main__':
